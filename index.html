@@ -3,117 +3,277 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Personal Information · Egor Grishin</title>
-  <meta name="description" content="Personal Webpage/" />
-  <link rel="stylesheet" href="assets/styles.css?v=4" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png?v=1">
-</head>
-<body>
-  <main class="container">
-<header>
-  <div class="header-row">
-    <img class="header-photo" src="assets/EGOR%20GR.jpg?v=1" alt="Egor Grishin" />
-    <div class="header-content">
-      <div class="site-title">Egor Grishin</div>
-      <div class="taglines">
-        <div>Exploring Finance Through Mathematics and Data</div>
-        <div>Applied Mathematics · Statistics · Quantitative Finance</div>
-        <div>Interested in pursuing a PhD in Applied Statistics or a related field</div>
-        <div>Currently Based in Shanghai</div>
-      </div>
-    </div>
-  </div>
 
-  <nav aria-label="Primary">
-    <ul class="nav">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="cv.html">CV</a></li>
-      <li><a href="activities.html">Projects</a></li>
-    </ul>
-  </nav>
-</header>
+  <title>Egor Grishin · Quantitative Finance and Applied Statistics</title>
+
+  <meta name="description"
+        content="Egor Grishin — MSc in Finance student at SAIF and Bocconi University, interested in applied mathematics, statistics, quantitative finance, and machine learning." />
+
+  <link rel="stylesheet" href="assets/styles.css?v=4" />
+  <link rel="icon" type="image/png" sizes="32x32"
+        href="assets/favicon.png?v=1" />
+
+  <style>
+    article a {
+      text-decoration: none;
+      text-underline-offset: 0.18em;
+    }
+
+    article a:hover,
+    article a:focus-visible {
+      text-decoration: underline;
+    }
+
+    a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+
+    .saif {
+      color: #cc0000;
+    }
+
+    .bocconi {
+      color: #0066cc;
+    }
+
+    .contact-details {
+      margin: 0;
+      font-style: normal;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-details a[href^="tel:"] {
+      display: inline-block;
+    }
+
+    .quote {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .attribution {
+      margin: 10px 0 0;
+    }
+
+    @media (max-width: 520px) {
+      .contact-details a,
+      .contact-details a[href^="tel:"] {
+        display: block;
+      }
+
+      .separator {
+        display: none;
+      }
+
+      .contact-details div + div {
+        margin-top: 6px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- HEADER -->
+
+    <header>
+      <div class="header-row">
+
+        <img class="header-photo"
+             src="assets/EGOR%20GR.jpg?v=1"
+             alt="Egor Grishin" />
+
+        <div class="header-content">
+
+          <div class="site-title">Egor Grishin</div>
+
+          <div class="taglines">
+            <div>Exploring Finance Through Mathematics and Data</div>
+            <div>Applied Mathematics · Statistics · Quantitative Finance</div>
+            <div>Currently based in Shanghai</div>
+          </div>
+
+        </div>
+      </div>
+
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li>
+            <a class="active" href="index.html"
+               aria-current="page">Home</a>
+          </li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="activities.html">Projects</a></li>
+        </ul>
+      </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
 
     <article>
-      <h1>Personal Information</h1>
+
+      <h1>About Me</h1>
       <hr />
-      
-<div class="card">
-    <div class="small">Interested in pursuing a PhD in Applied Statistics or a related field</div>
-  <div class="kv" style="margin:0 !important; padding:0 !important;">
-    <b>Contacts</b>
-    Mobile: <a class="contact-link" href="tel:+79032469061" style="text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">(7) 903 246 90 61</a> / <a class="contact-link" href="tel:+8616621326889" style="text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">(86) 166 213 268 89</a>
-    Email: <a class="contact-link" href="mailto:egrishin.25@saif.sjtu.edu.cn" style="text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">egrishin.25@saif.sjtu.edu.cn</a> / <a class="contact-link" href="mailto:egor.grishin@studbocconi.it" style="text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">egor.grishin@studbocconi.it</a>
-    LinkedIn: <a href="https://www.linkedin.com/in/nuc9ear/" target="_blank" rel="noopener noreferrer" style="text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">linkedin.com/in/nuc9ear</a>
-  </div>
-</div>
-  <div class="pills">
-    <div class="pill">Python</div>
-    <div class="pill">R</div>
-    <div class="pill">SQL</div>
-    <div class="pill">VBA</div>
-    <div class="pill">C++ (In process...)</div>
-    <div class="pill">LaTeX</div>    
-    <div class="pill">Machine Learning</div>
-  </div>
-</div>
-<div class="card">
-  <b>Languages:</b><br>
-  Russian (Native), English (Fleunt), Chinese (Intermediate Proficiency)
-</div>
 
-<p>
-I am currently pursuing a Double-degree Master of Science in Finance at 
-<a href="https://www.saif.sjtu.edu.cn/" target="_blank" rel="noopener noreferrer" style="color:#c00; text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">
-Shanghai Advanced Institute of Finance (SAIF)</a> and 
-<a href="https://www.unibocconi.it/en" target="_blank" rel="noopener noreferrer" style="color:#0066cc; text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">
-Bocconi University</a>,
-with a focus on Data Analysis, Econometrics, and applied Machine Learning. 
-</p>
+      <p>
+        I am currently pursuing a double-degree MSc in Finance
+        at the
+        <a class="saif"
+           href="https://www.saif.sjtu.edu.cn/"
+           target="_blank"
+           rel="noopener noreferrer">Shanghai Advanced Institute of Finance (SAIF)</a>
+        and
+        <a class="bocconi"
+           href="https://www.unibocconi.it/en"
+           target="_blank"
+           rel="noopener noreferrer">Bocconi University</a>,
+        with a focus on data analysis, econometrics,
+        and applied machine learning.
+      </p>
 
-<div class="card">
-  <b>Favorite quote:</b></br>
-  
-  <blockquote style="margin:0; line-height:1.6;">
-    “It does not matter how beautiful your theory is. It does not matter how smart you are. If it does not agree with experiment, it is wrong.”
-  </blockquote>
-  
-  <div class="small" style="margin-top:10px;">
-    Richard Feynman, American theoretical Physicist and one of the Founders of Quantum Electrodynamics.
-  </div>
-</div>
-      
-<h2>Quick links</h2>
-<ul>
-  <li>
-    <a href="cv.html" style="text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">CV (web)</a>
-    and
-    <a href="assets/cv.pdf" style="text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">CV (PDF)</a>
-  </li>
-  <li>
-    <a href="https://leetcode.com/u/Nuc9ear/" target="_blank" rel="noopener noreferrer"
-       style="text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">LeetCode</a>
-  (Like solving Algorithmic Challenges)
-  </li>
-  <li>
-    <a href="https://stepik.org/users/445438131/profile" target="_blank" rel="noopener noreferrer"
-     style="text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">Stepik</a>
-  (Coursera analogue in Russia)
-  </li>
-  <li>
-    <a href="https://github.com/Nuc9ear" target="_blank" rel="noopener noreferrer"
-     style="text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">GitHub</a>
-  (Portfolio)
-  </li>
-</ul>
+      <p>
+        I am interested in pursuing a PhD in applied statistics
+        or a related field.
+      </p>
+
+      <!-- CONTACT INFORMATION -->
+
+      <div class="card">
+
+        <strong>Contact Information</strong>
+
+        <address class="contact-details">
+
+          <div>
+            Mobile:
+            <a href="tel:+79032469061">+7 903 246 90 61</a>
+            <span class="separator"> / </span>
+            <a href="tel:+8616621326889">+86 166 2132 6889</a>
+          </div>
+
+          <div>
+            Email:
+            <a href="mailto:egrishin.25@saif.sjtu.edu.cn">egrishin.25@saif.sjtu.edu.cn</a>
+            <span class="separator"> / </span>
+            <a href="mailto:egor.grishin@studbocconi.it">egor.grishin@studbocconi.it</a>
+          </div>
+
+          <div>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/nuc9ear/"
+               target="_blank"
+               rel="noopener noreferrer">linkedin.com/in/nuc9ear</a>
+          </div>
+
+        </address>
+
+      </div>
+
+      <!-- TECHNICAL SKILLS -->
+
+      <div class="pills"
+           role="group"
+           aria-label="Technical skills">
+
+        <div class="pill">Python</div>
+        <div class="pill">R</div>
+        <div class="pill">SQL</div>
+        <div class="pill">VBA</div>
+        <div class="pill">C++ (currently learning)</div>
+        <div class="pill">LaTeX</div>
+        <div class="pill">Machine Learning</div>
+
+      </div>
+
+      <!-- LANGUAGES -->
+
+      <div class="card">
+        <strong>Languages</strong><br />
+        Russian (native), English (fluent),
+        Chinese (intermediate)
+      </div>
+
+      <!-- FAVORITE QUOTE -->
+
+      <div class="card">
+
+        <strong>Favorite Quote</strong>
+
+        <blockquote class="quote">
+          “It does not matter how beautiful your theory is.
+          It does not matter how smart you are.
+          If it does not agree with experiment, it is wrong.”
+        </blockquote>
+
+        <p class="small attribution">
+          Adapted from a lecture by Richard Feynman,
+          American theoretical physicist and one of the
+          founders of quantum electrodynamics.
+        </p>
+
+      </div>
+
+      <!-- QUICK LINKS -->
+
+      <h2>Quick Links</h2>
+
+      <ul>
+
+        <li>
+          <a href="cv.html">CV (web)</a>
+          and
+          <a href="assets/CV%20(Egor%20GRISHIN).pdf"
+             target="_blank"
+             rel="noopener noreferrer">CV (PDF)</a>
+        </li>
+
+        <li>
+          <a href="https://leetcode.com/u/Nuc9ear/"
+             target="_blank"
+             rel="noopener noreferrer">LeetCode</a>
+          — algorithmic problem-solving
+        </li>
+
+        <li>
+          <a href="https://stepik.org/users/445438131/profile"
+             target="_blank"
+             rel="noopener noreferrer">Stepik</a>
+          — online courses and professional development
+        </li>
+
+        <li>
+          <a href="https://github.com/Nuc9ear"
+             target="_blank"
+             rel="noopener noreferrer">GitHub</a>
+          — projects and repositories
+        </li>
+
+      </ul>
 
     </article>
 
+    <!-- FOOTER -->
+
     <footer class="footer">
-      <div>Last updated: <span data-last-updated></span></div>
-      <div class="small">© 2026 Egor Grishin. All rights reserved.</div>
+
+      <div>
+        Last updated:
+        <span data-last-updated></span>
+      </div>
+
+      <div class="small">
+        © 2026 Egor Grishin. All rights reserved.
+      </div>
+
     </footer>
+
   </main>
 
   <script src="assets/main.js"></script>
+
 </body>
 </html>
