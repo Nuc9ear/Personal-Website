@@ -389,6 +389,23 @@ li{ margin: 6px 0; }
 }
 
 
+/* Scale the web CV only, including headings sized in rem. */
+@media screen and (max-width: 680px){
+  html.cv-document{ font-size: 87.5%; }
+  .cv-document .container{ padding-inline: 14px; }
+  .cv-document .cv-bullets{ padding-inline-start: 0; }
+  .cv-document .pills.small .pill{ font-size: .875rem; }
+  .cv-document .cv-actions{ padding: 8px; gap: 6px; }
+  .cv-document .cv-actions .button{
+    font-size: .95rem;
+    padding-inline: 8px;
+    min-height: 44px;
+  }
+}
+@media screen and (max-width: 360px){
+  .cv-document .site-title{ font-size: 1.7rem; }
+}
+
 /* ===== FALLBACK FOR OLD CV HTML (.edu / .hon / .ach) =====
    This makes dates appear on the right even if the old cv.html is still used. */
 .edu,
